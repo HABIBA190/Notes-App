@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="app">
+    <h1>MY NOTES📝</h1>
+    
+    <input type="text" id="searchInput" placeholder="Search notes...">
+
+    <div style="display: flex; margin-bottom: 15px;">
+     <button id="openModal" class="floating-btn">+</button>
+
+
+      <div id="noteModal" class="modal">
+            <div class="modal-content">
+              <span id="closeModal" class="close">&times;</span>
+              <h2>Add New Note</h2>
+              <textarea id="longNoteInput" placeholder="Write your note here..."></textarea>
+              <button id="addNote">Add Note</button>
+            </div>
+      </div>
+   </div>
+  
+
+     <div class="notes-container" id="notesContainer">
+ 
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+
+
+</body>
+</html>
